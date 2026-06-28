@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home SIEM Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Home SIEM Lab</h1>
+    <p>Cyber Security Monitoring & Log Analysis</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#tools">Tools</a>
+    <a href="#logs">Logs</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Home SIEM Lab</h2>
+    <p>
+        A Home SIEM Lab helps you learn cyber security by collecting,
+        monitoring, and analyzing logs from different devices.
+    </p>
+</section>
+
+<section id="tools">
+    <h2>SIEM Tools</h2>
+    <div class="card">
+        <h3>Wazuh</h3>
+        <p>Open-source SIEM and XDR platform.</p>
+    </div>
+
+    <div class="card">
+        <h3>Elastic Stack</h3>
+        <p>Collect, search, and visualize logs.</p>
+    </div>
+
+    <div class="card">
+        <h3>Suricata</h3>
+        <p>Network intrusion detection system.</p>
+    </div>
+</section>
+
+<section id="logs">
+    <h2>Recent Alerts</h2>
+
+    <button onclick="showAlert()">Generate Alert</button>
+
+    <ul id="alertList"></ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: sharmav96553@gmail.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Home SIEM Lab</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
